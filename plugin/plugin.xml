@@ -1,0 +1,15 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<idea-plugin>
+  <id>local.npucoder</id><name>NPU-Coder</name><version>0.2.1-alpha</version>
+  <vendor>NPU-Coder contributors</vendor>
+  <description>Local Intel NPU inline code completion. Windows x64. Your GPU is for gaming. Your NPU is for coding.</description>
+  <idea-version since-build="262.8665" until-build="262.*"/>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <editorActionHandler action="InsertInlineCompletionAction" implementationClass="npucoder.AcceptOneLine"/>
+    <editorActionHandler action="InsertInlineCompletionLineAction" implementationClass="npucoder.AcceptReadyLine"/>
+    <inline.completion.provider implementation="npucoder.Provider"/>
+    <postStartupActivity implementation="npucoder.Warmup"/>
+    <notificationGroup id="NPU-Coder" displayType="BALLOON" isLogByDefault="true"/>
+  </extensions>
+</idea-plugin>

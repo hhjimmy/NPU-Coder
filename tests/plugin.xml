@@ -1,0 +1,6 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<idea-plugin>
+  <id>local.npucoder.test</id><name>NPU-Coder Alpha Test</name><version>1</version>
+  <vendor>NPU-Coder</vendor><depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij"><postStartupActivity implementation="alpha.test.Smoke"/></extensions>
+</idea-plugin>
